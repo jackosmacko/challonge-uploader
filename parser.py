@@ -109,6 +109,5 @@ def main():
 
     print(f"Wrote {len(entries)} rows to {output_path}")
 
-
 if __name__ == "__main__":
     main()
